@@ -1,0 +1,35 @@
+.titulo{
+    display: flex;
+    gap: 20px;
+}
+.contenedor{
+    border: 2px solid #333;
+    border-radius: 15px;
+    margin: 10px 20px;
+    padding: 10px;
+}
+.section1{
+    
+}
+.nav{
+    display: flex;
+    height: 100px;
+    border: 10px;
+    border-color: black;
+    background-color: sandybrown;
+    justify-content: center;
+}
+.footer{
+    display: flex;
+    background-color: palegoldenrod;
+}
+body{
+    display: flex;
+    grid-template-columns: 6;
+    grid-row: 2;
+}
+.navbar{
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 5px 20px;
+}
